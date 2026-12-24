@@ -360,7 +360,7 @@ The PHP PostgreSQL extensions `pdo_pgsql` and `pgsql` should be enabled.
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/vsy27cjzf9-jpg/EduPro.git
 cd EduPro
 ```
 
